@@ -1,10 +1,8 @@
-### Hi, I'm Amirlan 👋
+Hi, I'm Amirlan
 
 Computer Systems Engineering at NYU Shanghai, studying away in New York (Fall 2026) and
 at KAIST in Korea (Spring 2027). I build AI products that real people use, and I like
 making algorithms fast.
-
-**🏆 1st place, AISUM Agent Bowl ’26** · 1st of 16 teams, 821 users in 26 days
 
 ---
 
